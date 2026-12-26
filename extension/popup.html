@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Fix this page</title>
+<style>
+  :root { color-scheme: light dark; --line: light-dark(#d5d9e0, #39404d); --soft: light-dark(#4d5562, #b3bac6); --good: light-dark(#11653a, #7fd8a4); }
+  body { width: 340px; margin: 0; padding: 16px; font: 14px/1.45 system-ui, sans-serif; background: light-dark(#fff, #171b22); color: light-dark(#14171c, #eef1f5); box-sizing: border-box; }
+  h1 { font-size: 20px; margin: 0; } h2 { font-size: 14px; margin: 16px 0 6px; } p { margin: 4px 0 0; color: var(--soft); }
+  dl { display: grid; grid-template-columns: 1fr auto; margin: 12px 0; border-top: 1px solid var(--line); }
+  dt, dd { margin: 0; padding: 6px 0; border-bottom: 1px solid var(--line); } dd { font-variant-numeric: tabular-nums; font-weight: 600; }
+  button { font: inherit; padding: 7px 12px; border: 1px solid var(--soft); border-radius: 6px; background: none; color: inherit; cursor: pointer; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #4a90e2; outline-offset: 2px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; } form label { display: block; margin: 8px 0; } form span { display: block; font: 12px ui-monospace, monospace; color: var(--soft); overflow-wrap: anywhere; }
+  form input { font: inherit; width: 100%; box-sizing: border-box; padding: 6px 8px; border: 1px solid var(--soft); border-radius: 6px; background: none; color: inherit; }
+  #left { max-height: 220px; overflow: auto; } #said { color: var(--good); min-height: 20px; }
+</style>
+<h1 id="title">Looking at the page…</h1>
+<p id="where"></p>
+<dl id="counts"></dl>
+<div class="row">
+  <button id="always">Always on this site</button>
+  <button id="undo">Undo</button>
+  <button id="report">Copy report</button>
+</div>
+<form id="names" hidden>
+  <h2>These have no name and I could not guess one</h2>
+  <div id="left"></div>
+  <div class="row"><button>Save names</button><button type="button" id="share">Copy to share</button></div>
+</form>
+<p id="said" role="status"></p>
+<script src="popup.js"></script>
+</html>

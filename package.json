@@ -1,0 +1,10 @@
+{
+  "name": "fix-this-page",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A browser extension that repairs pages you cannot read or use with the keyboard.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "test": "node --test test/*.test.js", "eval": "node evals/run.js" },
+  "devDependencies": { "axe-core": "^4.10.0", "playwright": "^1.50.0" }
+}

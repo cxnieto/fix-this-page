@@ -1,0 +1,1132 @@
+{
+ "summary": {
+  "building": {
+   "pages": 18,
+   "before": 516,
+   "after": 30,
+   "allBefore": 687,
+   "allAfter": 199,
+   "cleanPages": 14,
+   "undone": 18,
+   "slowestMs": 46
+  },
+  "unseen": {
+   "pages": 20,
+   "before": 124,
+   "after": 2,
+   "allBefore": 124,
+   "allAfter": 2,
+   "cleanPages": 18,
+   "undone": 20,
+   "slowestMs": 20
+  },
+  "deliberate errors": {
+   "pages": 1,
+   "before": 21,
+   "after": 2,
+   "allBefore": 33,
+   "allAfter": 14,
+   "cleanPages": 0,
+   "undone": 1,
+   "slowestMs": 39
+  }
+ },
+ "results": [
+  {
+   "half": "building",
+   "name": "startbootstrap-sb-admin-2",
+   "page": "404.html",
+   "before": 11,
+   "after": 0,
+   "allBefore": 13,
+   "allAfter": 2,
+   "unsure": 11,
+   "done": 16,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 13,
+    "unsure": 12,
+    "button-name": 2,
+    "color-contrast": 8,
+    "image-alt": 1,
+    "list": 2
+   },
+   "rulesAfter": {
+    "all": 2,
+    "unsure": 11,
+    "list": 2
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-sb-admin-2",
+   "page": "blank.html",
+   "before": 9,
+   "after": 0,
+   "allBefore": 11,
+   "allAfter": 2,
+   "unsure": 10,
+   "done": 14,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 16,
+   "rulesBefore": {
+    "all": 11,
+    "unsure": 11,
+    "button-name": 2,
+    "color-contrast": 6,
+    "image-alt": 1,
+    "list": 2
+   },
+   "rulesAfter": {
+    "all": 2,
+    "unsure": 10,
+    "list": 2
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-sb-admin-2",
+   "page": "buttons.html",
+   "before": 47,
+   "after": 0,
+   "allBefore": 49,
+   "allAfter": 2,
+   "unsure": 10,
+   "done": 51,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 20,
+   "rulesBefore": {
+    "all": 49,
+    "unsure": 11,
+    "button-name": 2,
+    "color-contrast": 29,
+    "image-alt": 1,
+    "link-name": 15,
+    "list": 2
+   },
+   "rulesAfter": {
+    "all": 2,
+    "unsure": 10,
+    "list": 2
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-sb-admin-2",
+   "page": "cards.html",
+   "before": 22,
+   "after": 0,
+   "allBefore": 25,
+   "allAfter": 3,
+   "unsure": 10,
+   "done": 30,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 13,
+   "rulesBefore": {
+    "all": 25,
+    "unsure": 11,
+    "aria-progressbar-name": 1,
+    "button-name": 2,
+    "color-contrast": 18,
+    "image-alt": 1,
+    "link-name": 1,
+    "list": 2
+   },
+   "rulesAfter": {
+    "all": 3,
+    "unsure": 10,
+    "aria-progressbar-name": 1,
+    "list": 2
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-sb-admin-2",
+   "page": "charts.html",
+   "before": 17,
+   "after": 0,
+   "allBefore": 20,
+   "allAfter": 2,
+   "unsure": 10,
+   "done": 20,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 20,
+    "unsure": 11,
+    "button-name": 2,
+    "color-contrast": 14,
+    "image-alt": 1,
+    "link-in-text-block": 1,
+    "list": 2
+   },
+   "rulesAfter": {
+    "all": 2,
+    "unsure": 10,
+    "list": 2
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-sb-admin-2",
+   "page": "forgot-password.html",
+   "before": 4,
+   "after": 0,
+   "allBefore": 5,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 5,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 8,
+   "rulesBefore": {
+    "all": 5,
+    "unsure": 0,
+    "color-contrast": 4,
+    "label-title-only": 1
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-freelancer",
+   "page": "index.html",
+   "before": 11,
+   "after": 1,
+   "allBefore": 11,
+   "allAfter": 1,
+   "unsure": 4,
+   "done": 16,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 9,
+   "rulesBefore": {
+    "all": 11,
+    "unsure": 4,
+    "color-contrast": 7,
+    "link-name": 4
+   },
+   "rulesAfter": {
+    "all": 1,
+    "unsure": 4,
+    "color-contrast": 1
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-agency",
+   "page": "index.html",
+   "before": 7,
+   "after": 0,
+   "allBefore": 7,
+   "allAfter": 0,
+   "unsure": 23,
+   "done": 17,
+   "left": 0,
+   "again": 4,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 13,
+   "rulesBefore": {
+    "all": 7,
+    "unsure": 23,
+    "color-contrast": 7
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 23
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-clean-blog",
+   "page": "about.html",
+   "before": 3,
+   "after": 0,
+   "allBefore": 3,
+   "allAfter": 0,
+   "unsure": 7,
+   "done": 8,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 3,
+    "unsure": 7,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 7
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-clean-blog",
+   "page": "contact.html",
+   "before": 4,
+   "after": 1,
+   "allBefore": 4,
+   "allAfter": 1,
+   "unsure": 11,
+   "done": 8,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 9,
+   "rulesBefore": {
+    "all": 4,
+    "unsure": 11,
+    "color-contrast": 1,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 1,
+    "unsure": 11,
+    "color-contrast": 1
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-clean-blog",
+   "page": "index.html",
+   "before": 4,
+   "after": 0,
+   "allBefore": 4,
+   "allAfter": 0,
+   "unsure": 7,
+   "done": 9,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 4,
+    "unsure": 7,
+    "color-contrast": 1,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 7
+   }
+  },
+  {
+   "half": "building",
+   "name": "startbootstrap-clean-blog",
+   "page": "post.html",
+   "before": 3,
+   "after": 0,
+   "allBefore": 3,
+   "allAfter": 0,
+   "unsure": 9,
+   "done": 8,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 3,
+    "unsure": 9,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 9
+   }
+  },
+  {
+   "half": "building",
+   "name": "admin-lte@3",
+   "page": "iframe-dark.html",
+   "before": 9,
+   "after": 0,
+   "allBefore": 33,
+   "allAfter": 24,
+   "unsure": 0,
+   "done": 12,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 33,
+    "unsure": 1,
+    "aria-required-children": 1,
+    "button-name": 1,
+    "color-contrast": 1,
+    "link-name": 7,
+    "listitem": 23
+   },
+   "rulesAfter": {
+    "all": 24,
+    "unsure": 0,
+    "aria-required-children": 1,
+    "listitem": 23
+   }
+  },
+  {
+   "half": "building",
+   "name": "admin-lte@3",
+   "page": "iframe.html",
+   "before": 15,
+   "after": 0,
+   "allBefore": 39,
+   "allAfter": 24,
+   "unsure": 0,
+   "done": 18,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 18,
+   "rulesBefore": {
+    "all": 39,
+    "unsure": 1,
+    "aria-required-children": 1,
+    "button-name": 1,
+    "color-contrast": 7,
+    "link-name": 7,
+    "listitem": 23
+   },
+   "rulesAfter": {
+    "all": 24,
+    "unsure": 0,
+    "aria-required-children": 1,
+    "listitem": 23
+   }
+  },
+  {
+   "half": "building",
+   "name": "admin-lte@3",
+   "page": "index.html",
+   "before": 42,
+   "after": 3,
+   "allBefore": 70,
+   "allAfter": 31,
+   "unsure": 53,
+   "done": 55,
+   "left": 3,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 21,
+   "rulesBefore": {
+    "all": 70,
+    "unsure": 57,
+    "aria-required-children": 1,
+    "button-name": 8,
+    "color-contrast": 21,
+    "label": 9,
+    "link-name": 4,
+    "listitem": 26,
+    "scrollable-region-focusable": 1
+   },
+   "rulesAfter": {
+    "all": 31,
+    "unsure": 53,
+    "aria-required-children": 1,
+    "label": 3,
+    "listitem": 26,
+    "scrollable-region-focusable": 1
+   }
+  },
+  {
+   "half": "building",
+   "name": "admin-lte@3",
+   "page": "index2.html",
+   "before": 59,
+   "after": 0,
+   "allBefore": 87,
+   "allAfter": 28,
+   "unsure": 55,
+   "done": 69,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 25,
+   "rulesBefore": {
+    "all": 87,
+    "unsure": 55,
+    "aria-required-children": 1,
+    "button-name": 16,
+    "color-contrast": 39,
+    "link-name": 4,
+    "listitem": 26,
+    "scrollable-region-focusable": 1
+   },
+   "rulesAfter": {
+    "all": 28,
+    "unsure": 55,
+    "aria-required-children": 1,
+    "listitem": 26,
+    "scrollable-region-focusable": 1
+   }
+  },
+  {
+   "half": "building",
+   "name": "admin-lte@3",
+   "page": "index3.html",
+   "before": 31,
+   "after": 0,
+   "allBefore": 58,
+   "allAfter": 27,
+   "unsure": 0,
+   "done": 35,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 19,
+   "rulesBefore": {
+    "all": 58,
+    "unsure": 2,
+    "aria-required-children": 1,
+    "button-name": 1,
+    "color-contrast": 18,
+    "link-name": 12,
+    "listitem": 26
+   },
+   "rulesAfter": {
+    "all": 27,
+    "unsure": 0,
+    "aria-required-children": 1,
+    "listitem": 26
+   }
+  },
+  {
+   "half": "building",
+   "name": "admin-lte@3",
+   "page": "buttons.html",
+   "before": 218,
+   "after": 25,
+   "allBefore": 245,
+   "allAfter": 52,
+   "unsure": 31,
+   "done": 240,
+   "left": 2,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 46,
+   "rulesBefore": {
+    "all": 245,
+    "unsure": 41,
+    "aria-required-children": 1,
+    "button-name": 71,
+    "color-contrast": 140,
+    "label": 3,
+    "link-name": 4,
+    "listitem": 26
+   },
+   "rulesAfter": {
+    "all": 52,
+    "unsure": 31,
+    "aria-required-children": 1,
+    "color-contrast": 23,
+    "label": 2,
+    "listitem": 26
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-creative",
+   "page": "index.html",
+   "before": 4,
+   "after": 1,
+   "allBefore": 4,
+   "allAfter": 1,
+   "unsure": 11,
+   "done": 20,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 11,
+   "rulesBefore": {
+    "all": 4,
+    "unsure": 11,
+    "color-contrast": 4
+   },
+   "rulesAfter": {
+    "all": 1,
+    "unsure": 11,
+    "color-contrast": 1
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-grayscale",
+   "page": "index.html",
+   "before": 8,
+   "after": 0,
+   "allBefore": 8,
+   "allAfter": 0,
+   "unsure": 11,
+   "done": 13,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 11,
+   "rulesBefore": {
+    "all": 8,
+    "unsure": 11,
+    "color-contrast": 5,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 11
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-landing-page",
+   "page": "index.html",
+   "before": 8,
+   "after": 0,
+   "allBefore": 8,
+   "allAfter": 0,
+   "unsure": 9,
+   "done": 10,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 8,
+    "unsure": 9,
+    "color-contrast": 5,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 9
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-new-age",
+   "page": "index.html",
+   "before": 2,
+   "after": 0,
+   "allBefore": 2,
+   "allAfter": 0,
+   "unsure": 4,
+   "done": 2,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 11,
+   "rulesBefore": {
+    "all": 2,
+    "unsure": 4,
+    "color-contrast": 2
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 4
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-resume",
+   "page": "index.html",
+   "before": 16,
+   "after": 0,
+   "allBefore": 16,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 16,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 16,
+    "unsure": 0,
+    "color-contrast": 12,
+    "link-name": 4
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-stylish-portfolio",
+   "page": "index.html",
+   "before": 13,
+   "after": 0,
+   "allBefore": 13,
+   "allAfter": 0,
+   "unsure": 12,
+   "done": 21,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 13,
+    "unsure": 12,
+    "color-contrast": 7,
+    "frame-title": 1,
+    "link-name": 5
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 12
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-modern-business",
+   "page": "about.html",
+   "before": 6,
+   "after": 0,
+   "allBefore": 6,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 6,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 8,
+   "rulesBefore": {
+    "all": 6,
+    "unsure": 0,
+    "color-contrast": 6
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-modern-business",
+   "page": "blog-home.html",
+   "before": 8,
+   "after": 0,
+   "allBefore": 8,
+   "allAfter": 0,
+   "unsure": 4,
+   "done": 8,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 11,
+   "rulesBefore": {
+    "all": 8,
+    "unsure": 4,
+    "color-contrast": 4,
+    "link-name": 4
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 4
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-modern-business",
+   "page": "blog-post.html",
+   "before": 2,
+   "after": 0,
+   "allBefore": 2,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 3,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 11,
+   "rulesBefore": {
+    "all": 2,
+    "unsure": 0,
+    "color-contrast": 2
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-modern-business",
+   "page": "contact.html",
+   "before": 2,
+   "after": 1,
+   "allBefore": 2,
+   "allAfter": 1,
+   "unsure": 4,
+   "done": 1,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 8,
+   "rulesBefore": {
+    "all": 2,
+    "unsure": 4,
+    "color-contrast": 2
+   },
+   "rulesAfter": {
+    "all": 1,
+    "unsure": 4,
+    "color-contrast": 1
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-modern-business",
+   "page": "faq.html",
+   "before": 6,
+   "after": 0,
+   "allBefore": 6,
+   "allAfter": 0,
+   "unsure": 1,
+   "done": 6,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 6,
+    "unsure": 1,
+    "color-contrast": 2,
+    "link-name": 4
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 1
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-modern-business",
+   "page": "index.html",
+   "before": 0,
+   "after": 0,
+   "allBefore": 0,
+   "allAfter": 0,
+   "unsure": 7,
+   "done": 1,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 0,
+    "unsure": 7
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 7
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-shop-homepage",
+   "page": "index.html",
+   "before": 0,
+   "after": 0,
+   "allBefore": 0,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 0,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 0,
+    "unsure": 0
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-coming-soon",
+   "page": "index.html",
+   "before": 3,
+   "after": 0,
+   "allBefore": 3,
+   "allAfter": 0,
+   "unsure": 4,
+   "done": 6,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 12,
+   "rulesBefore": {
+    "all": 3,
+    "unsure": 4,
+    "link-name": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 4
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-sb-admin",
+   "page": "401.html",
+   "before": 3,
+   "after": 0,
+   "allBefore": 3,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 3,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 3,
+    "unsure": 0,
+    "color-contrast": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-sb-admin",
+   "page": "404.html",
+   "before": 4,
+   "after": 0,
+   "allBefore": 4,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 4,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 10,
+   "rulesBefore": {
+    "all": 4,
+    "unsure": 0,
+    "color-contrast": 3,
+    "image-alt": 1
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-sb-admin",
+   "page": "500.html",
+   "before": 3,
+   "after": 0,
+   "allBefore": 3,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 3,
+   "left": 0,
+   "again": 0,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 8,
+   "rulesBefore": {
+    "all": 3,
+    "unsure": 0,
+    "color-contrast": 3
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-sb-admin",
+   "page": "charts.html",
+   "before": 14,
+   "after": 0,
+   "allBefore": 14,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 15,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 9,
+   "rulesBefore": {
+    "all": 14,
+    "unsure": 0,
+    "button-name": 2,
+    "color-contrast": 11,
+    "link-name": 1
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-sb-admin",
+   "page": "index.html",
+   "before": 13,
+   "after": 0,
+   "allBefore": 13,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 14,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 20,
+   "rulesBefore": {
+    "all": 13,
+    "unsure": 0,
+    "button-name": 2,
+    "color-contrast": 10,
+    "link-name": 1
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "unseen",
+   "name": "startbootstrap-sb-admin",
+   "page": "layout-sidenav-light.html",
+   "before": 9,
+   "after": 0,
+   "allBefore": 9,
+   "allAfter": 0,
+   "unsure": 0,
+   "done": 10,
+   "left": 0,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 13,
+   "rulesBefore": {
+    "all": 9,
+    "unsure": 0,
+    "button-name": 2,
+    "color-contrast": 6,
+    "link-name": 1
+   },
+   "rulesAfter": {
+    "all": 0,
+    "unsure": 0
+   }
+  },
+  {
+   "half": "deliberate errors",
+   "name": "GOV.UK audit",
+   "page": "test-cases.html",
+   "before": 21,
+   "after": 2,
+   "allBefore": 33,
+   "allAfter": 14,
+   "unsure": 8,
+   "done": 22,
+   "left": 2,
+   "again": 1,
+   "leftovers": 0,
+   "undone": true,
+   "ms": 39,
+   "rulesBefore": {
+    "all": 33,
+    "unsure": 8,
+    "aria-allowed-role": 1,
+    "aria-roles": 1,
+    "blink": 1,
+    "button-name": 1,
+    "color-contrast": 5,
+    "dlitem": 2,
+    "empty-table-header": 1,
+    "frame-title": 1,
+    "image-alt": 1,
+    "image-redundant-alt": 1,
+    "input-image-alt": 2,
+    "label": 8,
+    "link-name": 2,
+    "list": 1,
+    "listitem": 1,
+    "marquee": 1,
+    "scrollable-region-focusable": 1,
+    "tabindex": 1,
+    "valid-lang": 1
+   },
+   "rulesAfter": {
+    "all": 14,
+    "unsure": 8,
+    "aria-allowed-role": 1,
+    "aria-roles": 1,
+    "blink": 1,
+    "button-name": 1,
+    "dlitem": 2,
+    "empty-table-header": 1,
+    "image-redundant-alt": 1,
+    "label": 1,
+    "list": 1,
+    "listitem": 1,
+    "marquee": 1,
+    "scrollable-region-focusable": 1,
+    "valid-lang": 1
+   }
+  }
+ ]
+}
