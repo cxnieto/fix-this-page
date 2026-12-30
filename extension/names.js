@@ -47,8 +47,12 @@
     [/\b(dropdown\w*)\b/, "Open menu"], [/\b(submit)\b/, "Submit"], [/\b(logout|sign-?out|salir)\b/, "Log out"], [/\b(map|location|marker|pin)\b/, "Map"], [/\b(star|rating)\b/, "Star"], [/\b(check|tick|ok)\b/, "Confirm"], [/\b(zoom)\b/, "Zoom"], [/\b(fullscreen)\b/, "Full screen"],
   ];
   const words = (s) => (s ?? "").replace(/([a-z])([A-Z])/g, "$1 $2").replace(/[_./#?=&]+/g, " ").toLowerCase();
+  /** Old sites write addresses in other encodings, and then the browser refuses to decode them. */
+  const decode = (s) => {
+    try { return decodeURIComponent(s); } catch { return s.replace(/%[0-9a-f]{0,2}/gi, " "); }
+  };
   const human = (s) => {
-    const text = clean(decodeURIComponent((s ?? "").replace(/%(?![0-9a-f]{2})/gi, "")).replace(/\.(html?|php|aspx?|png|jpe?g|gif|svg|webp|avif)$/i, "").replace(/[-_+.]+/g, " ").replace(/\b[0-9a-f]{8,}\b|\b\d{3,}\b/gi, ""));
+    const text = clean(decode(s ?? "").replace(/\.(html?|php|aspx?|png|jpe?g|gif|svg|webp|avif)$/i, "").replace(/[-_+.]+/g, " ").replace(/\b[0-9a-f]{8,}\b|\b\d{3,}\b/gi, ""));
     return /\p{L}{3}/u.test(text) && text.length < 60 ? text.charAt(0).toUpperCase() + text.slice(1) : "";
   };
 
@@ -61,7 +65,7 @@
     for (const [pattern, name] of ICONS) if (pattern.test(bag.replace(/[^\p{L}\p{N}-]+/gu, " "))) return name;
     const icon = /\b(?:fa|bi|icon|mdi|ti|glyphicon|ri|feather)-(?!(?:solid|regular|brands|lg|xs|sm|fw|spin|\d)\b|[1-9]x)([a-z][a-z-]{2,})/.exec(inner.map((n) => n.getAttribute("class")).join(" "));
     if (icon) return human(icon[1]);
-    if (e.matches("a[href]")) {
+    if (e.matches("a[href]") && URL.canParse(e.href, location.href)) {
       const url = new URL(e.href, location.href);
       const last = human(url.pathname.split("/").filter(Boolean).at(-1));
       return last || (url.origin === location.origin ? (url.pathname === "/" ? "Home" : "") : url.hostname.replace(/^www\./, ""));

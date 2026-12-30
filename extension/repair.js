@@ -66,7 +66,7 @@
       else if (name || small) yield { kind: "image", element: e, attributes: { alt: name } };
       else yield { kind: "image", element: e, unknown: true };
     }
-    for (const e of root.querySelectorAll("iframe:not([title], [aria-label])")) if (visible(e) && e.src) yield { kind: "frame", element: e, attributes: { title: human(new URL(e.src, location.href).hostname.replace(/^www\.|\.\w+$/g, "")) || "Embedded page" } };
+    for (const e of root.querySelectorAll("iframe:not([title], [aria-label])")) if (visible(e) && e.src) yield { kind: "frame", element: e, attributes: { title: human(URL.parse?.(e.src, location.href)?.hostname.replace(/^www\.|\.\w+$/g, "")) || "Embedded page" } };
   }
 
   function* pageFixes() {

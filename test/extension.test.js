@@ -94,3 +94,13 @@ test("the installed extension repairs a page and shows what it did", { timeout: 
   await popup.getByText("back as it was").waitFor({ timeout: 5000 });
   assert.equal(await page.getAttribute("#mystery", "aria-label"), null);
 });
+
+test("one address that cannot be read does not stop the other repairs", async () => {
+  const page = await open();
+  await page.evaluate(`document.body.insertAdjacentHTML("beforeend",
+    '<a id=latin href="/caf%E9-bar"><i></i>&nbsp;</a><a id=empty href="http://"><i></i>&nbsp;</a><iframe id=frame src="http://"></iframe><button id=after class=icon-close></button>')`);
+  const { done } = await page.evaluate("FTP.repair()");
+  assert.ok(done.length > 5);
+  assert.equal(await page.evaluate("document.getElementById('latin').ariaLabel"), "Caf bar");
+  assert.equal(await page.evaluate("document.getElementById('after').ariaLabel"), "Close");
+});
